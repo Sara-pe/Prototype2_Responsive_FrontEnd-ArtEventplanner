@@ -141,6 +141,16 @@ label {
   background-color: #ebebeb;
 }
 
+/* iPhone (Safari & Chrome) styles date inputs its own way and centers the date */
+.input[type="date"] {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.input[type="date"]::-webkit-date-and-time-value {
+  text-align: left;
+}
+
 /* ---------- Submit button ---------- */
 .btn {
   width: 100%;
