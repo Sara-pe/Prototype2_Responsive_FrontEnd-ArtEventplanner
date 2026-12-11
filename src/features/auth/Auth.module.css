@@ -188,3 +188,36 @@ input {
   background-repeat: no-repeat;
 }
 
+
+/* ---------- Demo account toast ---------- */
+
+.demoToast {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.demoToast p {
+  color: black;
+  padding-right: 4px;
+}
+
+/* White "i" (the icon's stroke) on a filled blue circle */
+.demoIcon {
+  flex-shrink: 0;
+  color: white;
+}
+
+.demoIcon circle {
+  fill: #065981;
+  stroke: #065981;
+}
+
+/* On phones sonner insets its toast area 16px from the left but keeps it full width,
+   pushing the pop-up 16px right. Fit the area to the screen so it's centered. */
+@media (max-width: 600px) {
+  .demoToaster[data-sonner-toaster] {
+    width: auto;
+  }
+}
